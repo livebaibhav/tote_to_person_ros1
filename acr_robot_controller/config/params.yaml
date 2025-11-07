@@ -1,0 +1,10 @@
+acr_robot_controller_node:
+  ros__parameters:
+    controller_type: 1
+    cmd_topic: "cmd_vel"
+    odom_topic: "odom"
+    emergency_stop_topic: "e_stop"
+    motor_diagnostics_topic: "motor_diagnostics"
+    battery_topic: "bms/battery_state"
+    cmd_vel_timeout: 0.25
+    publish_tf: True
