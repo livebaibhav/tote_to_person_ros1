@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>anscer_agv_bringup</name>
+  <version>0.0.0</version>
+  <description>The anscer_agv_bringup package</description>
+  <maintainer email="nvidia@todo.todo">nvidia</maintainer>
+  <license>TODO</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>lower_level_controller</exec_depend>
+  <exec_depend>reader_modules</exec_depend>
+  <exec_depend>twist_mux</exec_depend>
+  <exec_depend>anscer_description</exec_depend>
+  <exec_depend>graph_server</exec_depend>
+  <exec_depend>global_path_graph_planner</exec_depend>
+  <exec_depend>robot_pose_publisher</exec_depend>
+  <exec_depend>qr_mission_scheduler</exec_depend>
+  <exec_depend>qr_navigation</exec_depend>
+  <exec_depend>wms_data</exec_depend>
+  <exec_depend>tag_monitor</exec_depend>
+  <exec_depend>power_control</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
